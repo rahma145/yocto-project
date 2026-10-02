@@ -1,0 +1,19 @@
+From ef4929e64074cc69ff511f06d45358d91cc6d484 Mon Sep 17 00:00:00 2001
+From: rahma145 <rahma.rahali@ensi-uma.tn>
+Date: Mon, 3 Aug 2026 20:07:27 +0100
+Subject: [PATCH] rpi_arm64_defconfig: enable squashfs support
+
+---
+ configs/rpi_arm64_defconfig | 2 ++
+ 1 file changed, 2 insertions(+)
+
+diff --git a/configs/rpi_arm64_defconfig b/configs/rpi_arm64_defconfig
+index 02f942cf344..a5060599979 100644
+--- a/configs/rpi_arm64_defconfig
++++ b/configs/rpi_arm64_defconfig
+@@ -56,3 +56,5 @@ CONFIG_SYS_WHITE_ON_BLACK=y
+ CONFIG_VIDEO_BCM2835=y
+ CONFIG_CONSOLE_SCROLL_LINES=10
+ CONFIG_PHYS_TO_BUS=y
++CONFIG_FS_SQUASHFS=y
++CONFIG_CMD_SQUASHFS=y
